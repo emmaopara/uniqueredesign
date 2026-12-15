@@ -1,0 +1,169 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #FF6682;
+    --header-color: #574F98;
+    --accent-color: #D59BA9;
+    --bg-color2: #57509E;
+    --yellow-color: #FFDD00;
+}
+
+body {
+    width: 100%;
+    background-color: white;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Top nav styling begins here */
+
+.topnav {
+    width: 100%;
+    padding: .5rem;
+    background-color: var(--bg-color);
+    color: white;
+}
+
+.topnav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    list-style: none;
+    align-items: center;
+}
+
+.topnav ul li {
+    display: inline-block;
+    flex: 1;
+    text-align: center;
+}
+
+.topnav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+
+    .topnav a {
+        font-size: small;
+    }
+    
+}
+
+/* Header / Navigation Menu */
+
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-shadow: 1px 4px 10px rgb(241, 236, 236);
+}
+
+.icon-holder {
+    max-width: 320px;
+    
+}
+
+.icon-holder img {
+    width: 100%;
+    max-height: 90px;
+    display: block;
+    object-fit: contain;
+}
+
+.nav-holder ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 10px;
+}
+
+.nav-list {
+    color: var(--header-color);
+    font-size: 1.09rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.nav-list a {
+    display: block;
+    padding: 1rem;
+    
+}
+
+.nav-list a:hover {
+    color: var(--yellow-color);
+    background-color: var(--bg-color2);
+    border-bottom: 2px solid var(--yellow-color);
+}
+
+.active-nav {
+    background-color: var(--bg-color2);
+    border-bottom: 2px solid var(--yellow-color);
+    color: var(--yellow-color);
+}
+
+#open-sidebar-btn {
+    display: none;
+}
+
+#close-sidebar-btn {
+    display: none;
+}
+
+/* Mobile menu nav */
+
+@media (max-width: 768px) {
+    .icon-holder {
+        max-width: 200px;
+    }
+
+    #open-sidebar-btn {
+        display: block;
+    }
+
+    .nav-holder {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        width: 100%;
+        flex-direction: column;
+        gap: .2em;
+        z-index: 10;
+        background-color: white;
+        border-left: 1.5px solid rgb(156, 150, 150);
+        transform: translateX(100%);
+        transition: all 0.3s ease;
+    }
+
+    .nav-holder ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #close-sidebar-btn {
+        display: inline-block;
+        text-align: right;
+        width: 100%;
+        border: none;
+    }
+    
+    .nav-list a:hover {
+        background-color: transparent;
+        border-bottom: none;
+    }
+
+
+}
+
+/* Hero Section */
