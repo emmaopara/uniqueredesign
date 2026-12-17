@@ -16,6 +16,14 @@ body {
     width: 100%;
     background-color: white;
     font-family: sans-serif;
+    font-size: clamp(1rem , 1vw + 0.75rem, 1.25rem);
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 6rem);
+}
+h2{
+    font-size: clamp(1.5rem, 3vw, 3rem);
 }
 
 a {
@@ -81,6 +89,10 @@ header {
     object-fit: contain;
 }
 
+.nav-holder {
+    padding: 0;
+}
+
 .nav-holder ul{
     display: flex;
     flex-direction: row;
@@ -96,8 +108,8 @@ header {
 
 .nav-list a {
     display: block;
-    padding: 1rem;
-    
+    padding: 1.3rem;
+    transition: background-color 0.5s ease-in-out;
 }
 
 .nav-list a:hover {
@@ -122,7 +134,7 @@ header {
 
 /* Mobile menu nav */
 
-@media (max-width: 768px) {
+@media (max-width: 1020px) {
     .icon-holder {
         max-width: 200px;
     }
@@ -163,7 +175,321 @@ header {
         border-bottom: none;
     }
 
-
 }
 
 /* Hero Section */
+
+.hero-section {
+    width: 100%;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+}
+
+.hero-left,
+.hero-right {
+    flex: 1;
+}
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    padding: 1rem;
+}
+
+.hero-left h1 {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: var(--header-color);
+    text-wrap: pretty;
+}
+
+.hero-left p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#07032c;
+}
+
+.hero-links {
+    width: 100%;
+    margin: 2rem 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.hero-links a {
+    display: block;
+    padding: .5rem 1.9rem;
+    border-radius: 2rem ;
+    color: var(--bg-color);
+    text-transform: capitalize;
+    font-weight: 700;
+    border: 2px solid var(--yellow-color);
+    transition: background-color 0.5s ease;
+}
+
+
+.hero-links a:hover {
+    background-color: var(--yellow-color);
+}
+
+.hero-right img {
+    width: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        display: grid;
+    }
+
+    .hero-section > * {
+        grid-area: 1 / 1;
+    }
+
+    .hero-right,
+    .hero-left {
+        width: 100%;
+        height: 100%;
+
+    }
+
+    .hero-left {
+        max-width: 760px;
+        z-index: 1;
+        text-align: center;
+    }
+    
+    .hero-right img {
+        opacity: 0.6;
+    }
+    .hero-left h1{
+        text-shadow: 1px 3px 3px var(--bg-color);
+    }
+    .hero-left p{
+        text-shadow: 0px 0px 3px black;
+    }
+
+    .hero-links a {
+        background-color: var(--yellow-color);
+        border: 2px solid var(--bg-color);
+        font-weight: 400;
+    }
+    
+}
+
+
+/* Our values section */
+
+.values-section {
+    width: 100%;
+    margin-top: 4rem;
+}
+
+.values-section h2 {
+    text-align: center;
+    font-family: cursive;
+    color: var(--header-color);
+}
+
+.v-divs {
+    width: 85%;
+    margin: 5rem auto;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+
+    /* Responsivesness for the values section lives here */
+
+    @media (max-width:768px) {
+        flex-direction: column;
+        gap: 3rem;
+    }
+}
+
+.vcards {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    text-align: center;
+    background-color: var(--accent-color);
+    border-radius: 25px;
+    padding: 1rem;
+}
+
+.vcards img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-top: -2.95rem;
+    margin-bottom: 1rem;
+    place-self: center;
+}
+
+#card1 h3,
+#card2 h3,
+#card3 h3,
+#card4 h3 {
+    font-size: clamp(.95rem, 4vw, 1.2rem );
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 1rem;
+}
+
+
+#card1 p,
+#card2 p,
+#card3 p,
+#card4 p {
+    font-size: .95rem;
+    color: white;
+    line-height: 1.5rem;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#card1 {
+    background-color: rgb(117, 187, 12);
+}
+
+#card2 {
+    background-color: #a5048b;
+}
+
+#card3 {
+    background-color: #f0d002;
+}
+
+#card4 {
+    background-color: #e24461;
+}
+
+/* Classes section  */
+
+.classes-section {
+    width: 100%;
+    margin: 3rem 0;
+}
+
+.classes-section h2 {
+    text-align: center;
+    font-family: cursive;
+    color: var(--header-color);
+    margin-bottom: 2rem;
+}
+
+.classes-container {
+    width: 85%;
+    margin: 1rem auto;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+
+
+    @media (max-width: 768px) {
+        flex-direction: column;  
+    }
+}
+
+.class-items {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 2px solid whitesmoke;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.class-items img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    transition: all 1.22s ease;
+    overflow: hidden;
+}
+
+.class-items img:hover {
+    transform: scale(120%);
+}
+
+.class-content {
+    padding: 1rem;
+}
+
+.class-content h3 {
+    color: var(--header-color);
+    font-family: cursive;
+    margin-bottom: .85rem;
+}
+
+.class-content p {
+    color: rgb(67, 63, 63);
+    line-height: 1.55rem;
+    font-size: smaller;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Picnic Section */
+
+.picnic-section {
+    width: 100%;
+    display: grid;
+    background-image: url(../images/christmas\ -party.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.picnic-section > * {
+    grid-area: 1 / 1;
+}
+
+.overlay {
+    background-color:rgba(87, 80, 158, 0.7);
+}
+
+.picnic-content {
+    z-index: 1;
+    text-align: center;
+    color: white;
+}
+
+.picnic-content p:nth-child(1) {
+    margin: 2rem 0 1rem;
+}
+
+.picnic-content h2 {
+    font-family: cursive;
+}
+
+.picnic-content p:nth-of-type(2) {
+    margin: 2rem 0 2rem;
+    color: red;
+    font-weight: bold;
+    animation: blink 1s infinite alternate;
+}
+
+@keyframes blink {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+.picnic-content button {
+    border: none;
+    padding: .8rem 1.8rem;
+    background-color: var(--yellow-color);
+    color: var(--header-color);
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    text-transform: capitalize;
+}
