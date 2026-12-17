@@ -439,7 +439,7 @@ header {
 .picnic-section {
     width: 100%;
     display: grid;
-    background-image: url(../images/christmas\ -party.jpg);
+    background-image: url(.../images/christmas\ -party.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
