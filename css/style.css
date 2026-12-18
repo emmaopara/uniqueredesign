@@ -34,7 +34,7 @@ a {
 
 .topnav {
     width: 100%;
-    padding: .5rem;
+    padding: .1rem;
     background-color: var(--bg-color);
     color: white;
 }
@@ -440,7 +440,7 @@ header {
 .picnic-section {
     width: 100%;
     display: grid;
-    background-image: url(/images/christmas-party.webp);
+    background-image: url(../images/christmas-party.webp);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -735,6 +735,7 @@ footer {
 .c1 {
     color: white;
     font-weight: 600;
+    font-size: 14px;
 }
 
 @media (max-width: 1024px) {
@@ -748,9 +749,10 @@ footer {
         width: 95%;
     }
 
-    .abt img{
-
+    .abtchilds span {
+        width: 95%;
     }
+
 }
 
 .stat-rows {
@@ -818,7 +820,7 @@ footer {
     font-weight: bold;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: var(--accent-color);
-
+    text-align: center;
 }
 
 .staff span {
@@ -845,4 +847,82 @@ footer {
 .line {
     background-color: var(--accent-color);
     width: 1px;
+}
+
+/* Contact section */
+
+.map-section {
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.map-section iframe {
+    width: 100%;
+}
+
+.contact-form {
+    padding: 2rem;
+    position: relative;
+    margin-top: -450px;
+    margin-bottom: 50px;
+    width: 40%;
+    background-color: rgba(7, 3, 44, 0.8);
+}
+
+.contact-form h2{
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+.contact-form .line {
+  margin: 0 0 2rem;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 65%;
+  padding: .5rem;
+  display: inline;
+  border: none;
+  border-bottom: 1px solid var(--bg-color);
+  margin-bottom: .5rem;
+}
+
+.contact-form textarea {
+  max-width: 65%;
+}
+
+.contact-form input::placeholder {
+  color: var(--header-color);
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: .9rem;
+}
+
+.contact-form textarea::placeholder {
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 1.125rem;
+}
+
+.contact-form button {
+  padding: .5rem 1.3rem;
+  font-size: 1.125rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  border: none;
+  background-color: var(--yellow-color);
+  color: white;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  display: block;
+}
+
+@media (max-width: 1024px) {
+    .contact-form {
+        padding: 2rem;
+        position: static;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        width: 100%;
+        background-color: rgba(7, 3, 44, 0.8);
+    }
+
 }
