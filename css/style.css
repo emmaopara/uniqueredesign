@@ -440,7 +440,7 @@ header {
 .picnic-section {
     width: 100%;
     display: grid;
-    background-image: url(.../images/christmas\ -party.jpg);
+    background-image: url(../images/christmas\ -party.webp);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -457,7 +457,7 @@ header {
 .picnic-content {
     z-index: 1;
     text-align: center;
-    color: white;
+    color: var(--accent-color);
 }
 
 .picnic-content p:nth-child(1) {
@@ -504,7 +504,8 @@ header {
 .news-section h2 {
     text-align: center;
     color: var(--header-color);
-    margin: 4rem 0 2.5rem;
+    margin: 3rem 0 2.5rem;
+    font-family: cursive;
 }
 
 .news-holder {
@@ -563,7 +564,7 @@ header {
     flex-direction: row;
     gap: 1rem;
     padding: 4rem 0 3rem;
-    background-color: #f8d8dd;
+    background-color: #fceaed;
     justify-content: center;
 }
 
@@ -668,4 +669,180 @@ footer {
     max-height: 85px;
     object-fit: cover;
     border-radius: .5rem;
+}
+
+
+
+
+
+
+
+/* About Page */
+
+.about-hero {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    padding: 3rem 0;
+    background-color: var(--accent-color);
+
+}
+
+.abt {
+    width: 40%;
+    margin: 0 auto;
+}
+
+.abt h1 {
+    font-size: 2.25rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.abt p {
+    line-height: 1.55rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 1rem;
+    line-break: anywhere;
+    color: white;
+}
+
+.abt img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.abtchilds {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.abtchilds span {
+    width: 40%;
+}
+
+.c1 svg{
+    width: 28px;
+    height: 28px;
+    vertical-align: middle;
+    stroke: var(--yellow-color);
+}
+
+.c1 {
+    color: white;
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .about-hero {
+        flex-direction: column;
+        padding: 0;
+        gap: 2rem;
+    }
+
+    .abt {
+        width: 95%;
+    }
+
+    .abt img{
+
+    }
+}
+
+.stat-rows {
+    width: 100%;
+    display: flex;
+    gap: 1.5rem;
+  justify-content: center;
+}
+
+.stats {
+
+  p:nth-of-type(1) {
+    font-family: sans-serif;
+    font-size: 2.5rem;
+  }
+
+  p:nth-of-type(2) {
+    font-weight: lighter;
+    text-shadow: none;
+    animation: none;
+  }
+}
+
+/* Meet our staf */
+
+.staff-p {
+    width: 70%;
+    margin: 1rem auto 2.5rem;
+    text-align: center;
+
+
+    @media (max-width: 768px) {
+        width: 98%;
+        margin: 0rem auto 2.5rem;
+    }
+}
+
+.staff-container {
+    width: 90%;
+    display: flex;
+    margin: 2rem auto;
+    justify-content: center;
+    gap: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}
+
+.staff {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.staff img {
+    width: 90px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 20%;
+    border: 2px solid var(--accent-color);
+    margin: 1px auto;
+}
+
+.staff p {
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--accent-color);
+
+}
+
+.staff span {
+    font-size: 14px;
+    text-align: center;
+    color: rgb(63, 61, 61);
+}
+
+.divs2 {
+    flex: 1;
+}
+
+.divs2 h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--accent-color);
+}
+
+.divs2 p {
+    line-break: anywhere;
+    line-height: 2rem;
+}
+
+.line {
+    background-color: var(--accent-color);
+    width: 1px;
 }

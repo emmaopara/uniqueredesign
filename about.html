@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique Ambassadors School</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+    <div class="topnav">
+        <ul>
+            <li><a href="tel:"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFDD00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone preview-icon"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> +234 9088959949</a></li>
+
+            <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFDD00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail preview-icon"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> <a href="mailto:">info@uniqueambassador.com</a></li>
+
+            <li><a href=""><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFDD00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-user preview-icon"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg> Staff Login</a></li>
+        </ul>
+    </div>
+
+    <header>
+
+        <div class="icon-holder">
+            <a href="./"><img src="./images/uniqueLogo.png" alt="Unique Ambassadors International School logo"></a>
+        </div>
+
+        <nav class="nav-holder">
+            <ul>
+                <!-- close menu bar icon -->
+                <li><button id="close-sidebar-btn" onclick="closeSideBar()" aria-label="close sidebar" aria-expanded="false" aria-controls="navlinks">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="45px" height="50px" viewBox="0 0 32 32" fill="none">
+                        <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
+                    </svg>
+                </button></li>
+                <li class="nav-list"><a href="/home">Home</a></li>
+                <li class="nav-list"><a href="/about" class="active-nav">About</a></li>
+                <li class="nav-list"><a href="/contact">Contact</a></li>
+                <li class="nav-list"><a href="/services">Check Result</a></li>
+                <li class="nav-list"><a href="/blog">Academic Calendar</a></li>
+                <li class="nav-list"><a href="/careers">Gallery</a></li>
+                <li class="nav-list"><a href="/blog">Blog</a></li>
+                <li class="nav-list"><a href="/Staff">Staff Login</a></li>
+            </ul>
+        </nav>
+
+        <!-- Open menu side bar -->
+        <button id="open-sidebar-btn" onclick="openSideBar()" aria-label="Open Sidebar">
+            <svg width="45px" height="50px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_429_11066)">
+                <path d="M3 6.00092H21M3 12.0009H21M3 18.0009H21" stroke="#292929" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                <clipPath id="clip0_429_11066">
+                <rect width="24" height="24" fill="white" transform="translate(0 0.000915527)"/>
+                </clipPath>
+                </defs>
+            </svg>
+        </button>
+
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+
+        <section class="about-hero">
+            
+            <div class="abt">
+                <h1>Play as you learn</h1>
+
+                <p>
+                    Our philosophy is learning through play as we offer a stimulating environment for children. Our philosophy is learning through play as we offer a stimulating environment for children.
+                </p>
+
+                <div class="abtchilds">
+                    <span class="c1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#bd5c5c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun preview-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg> Full day Sessions
+                    </span>
+
+                    <span class="c1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#bd5c5c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-check preview-icon"><path d="m15 6 2 2 4-4"/><path d="M2 12h20A10 10 0 1 1 12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 4-10"/></svg> Online access
+                    </span>
+
+                    <span class="c1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg> Varied classes
+                    </span>
+
+                    <span class="c1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#bd5c5c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sticker preview-icon"><path d="M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/><path d="M15 3v5a1 1 0 0 0 1 1h5"/><path d="M8 13h.01"/><path d="M16 13h.01"/><path d="M10 16s.8 1 2 1c1.3 0 2-1 2-1"/></svg> friendly place
+                    </span>
+                </div>
+            </div>
+
+            <div class="abt">
+                <img src="./images/kidsplaying.jpg" alt="">
+            </div>
+            
+        </section>
+
+        <!-- Core Values Sectiion -->
+
+        <section class="values-section">
+
+            <h2>Our Core Values</h2>
+
+            <div class="v-divs">
+                <div class="divs2">
+                    <h3>Our Mission</h3>
+
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid minima blanditiis nulla eum amet quia quod rerum reiciendis tempore quis! Ea ratione consequuntur cupiditate sapiente suscipit in. Minima, dolorum voluptatem? <br><br> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut dolore, voluptatibus non dicta nostrum earum optio molestias vitae tempore tempora accusantium omnis officia itaque. Modi, consectetur quia. Enim, eveniet voluptatibus. <br> Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quia voluptatum voluptatibus repellendus atque hic harum corporis temporibus ex minus nam, optio commodi officia saepe maxime vel assumenda? Consequatur, aut?</p>
+                </div>
+                <div class="line"></div>
+                <div class="divs2">
+                    <h3>Our Vision</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam cupiditate tempora autem laborum natus culpa. Iure repellendus eius velit officia accusantium, eaque recusandae architecto quis commodi, esse sed. Quis, deserunt? <br> <br> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum, voluptatibus! Beatae, impedit deleniti, molestias ea velit, numquam reiciendis rem eveniet facere consequatur possimus corrupti voluptas? Corrupti deserunt fugiat reprehenderit obcaecati?
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis perferendis error aliquid nobis expedita
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="picnic-section">
+
+            <div class="overlay"></div>
+
+            <div class="picnic-content stat-rows">
+                <div class="stats">
+                    <p>0</p>
+                    <p>Certified Teachers</p>
+                </div>
+                <div class="stats">
+                    <p>0</p>
+                    <p>Students Enrolled</p>
+                </div>
+                <div class="stats">
+                    <p>0%</p>
+                    <p>Passing to University</p>
+                </div>
+                <div class="stats">
+                    <p>0%</p>
+                    <p>Satisfied Parents</p>
+                </div>
+            
+            </div>
+
+
+        </section>
+
+        <!-- Meet Our Staff section -->
+
+        <section class="news-section">
+            <h2>meet our staff</h2>
+
+            <p class="staff-p">All staff have access to professional opportunities that include international placement, training and professional development programmes.</p>
+
+            <div class="staff-container">
+                <div class="staff">
+                    <img src="./images/principal-sch.webp" alt="">
+                    <p>Mrs. Simone Payne</p>
+                    <span>Nursery school Teacher</span>
+                    <span>+234 9088765567</span>
+                    <span>simone@uniqueacademy.com</span>
+                </div>
+
+                <div class="staff">
+                    <img src="./images/principal-sch.webp" alt="">
+                    <p>Mrs. Simone Payne</p>
+                    <span>Nursery school Teacher</span>
+                    <span>+234 9088765567</span>
+                    <span>simone@uniqueacademy.com</span>
+                </div>
+
+                <div class="staff">
+                    <img src="./images/principal-sch.webp" alt="">
+                    <p>Mrs. Simone Payne</p>
+                    <span>Nursery school Teacher</span>
+                    <span>+234 9088765567</span>
+                    <span>simone@uniqueacademy.com</span>
+                </div>
+
+                <div class="staff">
+                    <img src="./images/principal-sch.webp" alt="">
+                    <p>Mrs. Simone Payne</p>
+                    <span>Nursery school Teacher</span>
+                    <span>+234 9088765567</span>
+                    <span>simone@uniqueacademy.com</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="adm">
+            <h3>Apply for <span>Admission</span></h3>
+
+            <button>Learn More</button>
+
+        </section>
+
+
+        <section class="ext-links">
+
+            <div class="items2">
+                <a href="">
+                    <img src="./images/girl-smilling.webp" alt="">
+                    <p>Our Timetable</p>
+                </a>
+            </div>
+
+            <div class="items2">
+                <a href="">
+                    <img src="./images/schinterior.jpeg" alt="">
+                    <p>Our Pricing</p>
+                </a>
+            </div>
+
+            <div class="items2">
+                <a href="">
+                    <img src="./images/girl-smilling.webp" alt="">
+                    <p>Our Gallery</p>
+                </a>
+            </div>
+
+        </section>
+
+        <footer>
+            <section class="footer-section">
+
+                <div class="foots">
+                    <img src="./images/uniqueLogo.png" alt="" class="foot-logo">
+
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Explicabo facilis cum maxime enim quis rem error incidunt cupiditate laudantium? Distinctio voluptatum perspiciatis repellendus voluptatem explicabo delectus reiciendis doloremque hic temporibus.</p>
+
+                    <div class="socials">
+
+                    </div>
+
+
+                </div>
+
+                <div class="foots">
+                    <h3>Quick links</h3>
+
+                    <ul>
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About US</a></li>
+                        <li><a href="">Program</a></li>
+                        <li><a href="">classes</a></li>
+                        <li><a href="">News</a></li>
+                    </ul>
+                </div>
+
+                <div class="foots">
+                    <h3>Media Gallery</h3>
+
+                    <div class="foot-media">
+                        <img src="./images/boy-smilling.webp" alt="">
+                        <img src="./images/girl-smilling.webp" alt="">
+                        <img src="./images/kids-in-classroom.webp" alt="">
+                        <img src="./images/morning-devotion.webp" alt="">
+                        <img src="./images/schkids1.webp" alt="">
+                        <img src="./images/heroImage.webp" alt="">
+                    </div>
+                </div>
+
+                <div class="foots">
+                    <h3>Get in touch</h3>
+
+                    <ul>
+                        <li>Unique Address goes here</li>
+                        <li>Phone Number goes here</li>
+                        <li>Email contct goes here</li>
+                        <li>Mon - fri 8Am - 4pm</li>
+                    </ul>
+                </div>
+            </section>
+
+        </footer>
+
+
+
+
+    </main>
+    
+</body>
+</html>
