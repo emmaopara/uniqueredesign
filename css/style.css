@@ -61,8 +61,9 @@ a {
 
 @media (max-width: 768px) {
 
-    .topnav a {
-        font-size: small;
+    .topnav {
+        font-size: .755rem;
+        padding: 5px;
     }
     
 }
@@ -631,6 +632,10 @@ footer {
     gap: 1rem;
 }
 
+.f-items {
+    text-transform: capitalize;
+}
+
 .foot-logo {
     width: 100%;
     height: 70px;
@@ -874,7 +879,7 @@ footer {
 }
 
 .contact-form h2{
-  color: var(--accent-color);
+  color: var(--yellow-color);
   margin-bottom: 1rem;
 }
 
@@ -928,7 +933,11 @@ footer {
         background-color: rgba(7, 3, 44, 0.8);
     }
 
-    
+    .contact-form input{
+        padding: .8rem;
+        font-size: 1rem;
+    }
+
     .contact-form input, .contact-form textarea {
         width: 95%;
     }
@@ -1158,7 +1167,7 @@ footer {
   margin-left: 10px;
 }
 .blog-link span {
-  color: var(--bg-color);
+  color: var(--accent-color);
 }
 
 @media (max-width: 768px) {
